@@ -1,0 +1,6 @@
+CREATE TABLE CollegeCourseCatalog (
+    course_id INT,
+    course_name VARCHAR(100),
+    duration_months INT,
+    course_fee DECIMAL(10,2)
+);
